@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for The Independense. Learn how account information may be used when publishing content.">
+  <title>Privacy Policy | The Independense</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #20242b;
+      --muted: #596273;
+      --accent: #2457a7;
+      --border: #e3e7ed;
+      --content-width: 1080px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #fff;
+      color: var(--ink);
+      font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    a { color: var(--accent); }
+    a:focus-visible { outline: 3px solid #8bb5ff; outline-offset: 3px; }
+
+    .container {
+      width: min(var(--content-width), calc(100% - 40px));
+      margin-inline: auto;
+    }
+
+    header { border-bottom: 1px solid var(--border); }
+
+    .header-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      color: var(--ink);
+      font-size: 1.15rem;
+      font-weight: 750;
+      letter-spacing: -0.02em;
+      text-decoration: none;
+    }
+
+    nav { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+
+    nav a {
+      color: var(--muted);
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    nav a:hover, nav a[aria-current="page"] { color: var(--accent); }
+
+    main { min-height: calc(100vh - 150px); }
+
+    .content {
+      max-width: 780px;
+      padding-top: 64px;
+      padding-bottom: 76px;
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 750;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      line-height: 1.15;
+      letter-spacing: -0.045em;
+    }
+
+    .updated { margin: 0 0 34px; color: var(--muted); font-size: 0.95rem; }
+    h2 { margin: 30px 0 8px; font-size: 1.3rem; letter-spacing: -0.02em; }
+    p { margin: 0 0 14px; }
+    .note { padding: 16px 18px; border-left: 3px solid var(--accent); background: #f6f8fb; color: var(--muted); }
+
+    footer {
+      padding: 22px 0;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 20px;
+    }
+
+    footer p { margin: 0; }
+    footer nav { gap: 8px 18px; }
+
+    @media (max-width: 600px) {
+      .header-inner { align-items: flex-start; flex-direction: column; padding: 16px 0; gap: 8px; }
+      nav { gap: 6px 16px; }
+      .content { padding-top: 44px; padding-bottom: 56px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html">The Independense</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="container content">
+      <p class="eyebrow">The Independense</p>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: November 28, 2026</p>
+
+      <p>
+        This Privacy Policy explains how The Independense handles information in
+        connection with our website and content-publishing activities. We aim to
+        use information only as needed to operate and publish our content.
+      </p>
+
+      <h2>Account authentication and access</h2>
+      <p>
+        Account authentication may be used to connect social media accounts to
+        publishing tools or services. When an account is connected, social media
+        account information may be accessed only for the purpose of publishing
+        content on our behalf.
+      </p>
+
+      <h2>How information is used</h2>
+      <p>
+        Information made available through an authorized account connection is
+        used to support content publishing. We do not sell personal information.
+      </p>
+
+      <h2>Information removal requests</h2>
+      <p>
+        You may request removal of information stored by us by contacting us at
+        the email address below. We will review and respond to your request.
+        Information held by a social media platform is also subject to that
+        platform’s own privacy policies and controls.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        For privacy questions or removal requests, contact:
+        <a href="mailto:your-email@example.com">your-email@example.com</a>
+      </p>
+      <p class="note">
+        Before publishing this site, replace the placeholder email address with
+        an email address you monitor.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>&copy; 2026 The Independense. All rights reserved.</p>
+      <nav aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
